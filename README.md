@@ -1,6 +1,6 @@
 ### 6. Answer the following questions clearly:
 
-1. What is the difference between **getElementById, getElementsByClassName, and querySelector / querySelectorAll**?
+1. What is the difference between **getElementById, getElementsByClassName, and querySelector / querySelectorAll**? <br>
     Ans: Basically, getElementById, getElementsByClassName, querySelector, and querySelectorAll are JavaScript methods used to select and retrieve HTML elements from the Document Object Model (DOM). The differences between them are given below:-
     1. getElementById : By using this methos we can select a HTML element using its unique id. We can select only single HTML element from DOM using that Javascript method. But It must have a unique id.
 
